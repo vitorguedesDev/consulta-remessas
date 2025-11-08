@@ -1,0 +1,17 @@
+{
+    "ACOES": {
+        "ETAPA": "str",
+        "ACAO": "str"
+    },
+    "BS_REM_NATURA": {
+        "REMESSA": "int64",
+        "PEDIDO": "str",
+        "STATUS BRUDAM": "str"
+    },
+    "BASE BRUDAM": {
+        "MD": "int64",
+        "STATUS MD": "str",
+        "PEDIDO": "str",
+        "DESCRICAO ULTIMO": "str"
+    }
+}

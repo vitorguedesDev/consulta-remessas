@@ -1,0 +1,66 @@
+[
+    {
+        "ETAPA": "Análise de canhoto SPP",
+        "ACAO": "NATURA"
+    },
+    {
+        "ETAPA": "Análise de comprovante de coleta",
+        "ACAO": "NATURA"
+    },
+    {
+        "ETAPA": "Coleta de pedido",
+        "ACAO": "DEVOLVER"
+    },
+    {
+        "ETAPA": "Coleta de produto",
+        "ACAO": "DEVOLVER"
+    },
+    {
+        "ETAPA": "Devolução de insucesso de entrega",
+        "ACAO": "DEVOLVER"
+    },
+    {
+        "ETAPA": "Devolução de pedido",
+        "ACAO": "DEVOLVER"
+    },
+    {
+        "ETAPA": "Devolução Pós Coleta",
+        "ACAO": "DEVOLVER"
+    },
+    {
+        "ETAPA": "Entrega urgente",
+        "ACAO": "ENTREGAR"
+    },
+    {
+        "ETAPA": "Notificação de caixa trocada",
+        "ACAO": "BOT BOV"
+    },
+    {
+        "ETAPA": "Posição de entrega",
+        "ACAO": "ENTREGAR"
+    },
+    {
+        "ETAPA": "Posição de Reentrega",
+        "ACAO": "ENTREGAR"
+    },
+    {
+        "ETAPA": "Reconhecimento de entrega",
+        "ACAO": "DEVOLVER"
+    },
+    {
+        "ETAPA": "Recuperação de pedido",
+        "ACAO": "DEVOLVER"
+    },
+    {
+        "ETAPA": "Reentrega de Pedido",
+        "ACAO": "ENTREGAR"
+    },
+    {
+        "ETAPA": "Solicitação de canhoto",
+        "ACAO": "DEVOLVER"
+    },
+    {
+        "ETAPA": "Solicitação de canhoto SPP",
+        "ACAO": "DEVOLVER"
+    }
+]
