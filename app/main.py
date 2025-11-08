@@ -3,10 +3,8 @@ from pathlib import Path
 import os
 import json
 
-# TODO: usar o Observer para verificar quando chegar um novo arquivo
-# from watchdog.observers import Observer
-# from watchdog.events import FileSystemEventHandler
 
+# TODO: adicionar comentários e docstrings
 
 src = Path("./data")
 src.mkdir(exist_ok=True)
